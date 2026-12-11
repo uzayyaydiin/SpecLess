@@ -1,0 +1,23 @@
+/* Restrained scientific documentation palette; native PyData light/dark themes. */
+html[data-theme="light"] {
+  --pst-color-primary: #344e64;
+  --pst-color-secondary: #80643e;
+  --pst-color-link: #345b77;
+  --pst-color-link-hover: #80643e;
+  --pst-color-text-base: #26313b;
+}
+html[data-theme="dark"] {
+  --pst-color-primary: #a9c8df;
+  --pst-color-secondary: #d3b98c;
+  --pst-color-link: #b4cee1;
+  --pst-color-link-hover: #ead2a8;
+}
+.bd-main .bd-content .bd-article-container { max-width: 64rem; }
+.bd-header .navbar-brand { font-weight: 650; letter-spacing: -0.035em; font-size: 1.35rem; }
+h1, h2, h3 { letter-spacing: -0.025em; }
+.specless-kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem; font-weight: 650; color: var(--pst-color-secondary); }
+.specless-intro { font-size: 1.15rem; line-height: 1.65; max-width: 52rem; }
+.sd-card { border-radius: .25rem !important; box-shadow: none !important; }
+.sd-card-title { font-weight: 650; }
+.sd-card .sd-card-header { font-size: .76rem; letter-spacing: .08em; text-transform: uppercase; }
+table.docutils { font-variant-numeric: tabular-nums; }
