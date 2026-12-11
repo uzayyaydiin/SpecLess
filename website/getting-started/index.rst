@@ -27,7 +27,7 @@ Verify the installation:
    python -m pip show specless-astro
 
 Morphology with KiDS + VIKING
-----------------------------
+-----------------------------
 
 .. code-block:: python
 
