@@ -15,3 +15,5 @@ choose Settings > Pages > Deploy from a branch > pydata-pages > /(root).
 Subsequent GITHUB_TOKEN pushes do not automatically trigger a branch-based
 Pages build, so a human-initiated update or an Actions-based deployment
 workflow is needed for subsequent public releases.
+
+The HTML artifact is also retained by the build workflow for inspection.
